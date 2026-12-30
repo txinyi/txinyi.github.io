@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1240" viewBox="0 0 560 1240" role="img" aria-label="Curiosity &amp; Rabbit Holes">
+<title>Curiosity &amp; Rabbit Holes</title>
+<style>
+  .anim { transform-box: fill-box; transform-origin: center; }
+</style>
+<g id="background"><rect width="560" height="1240" fill="#D2B7DF"/></g>
+
+<g id="stars" fill="#F7E3A1">
+  <path d="M405 415 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7Z"/>
+  <path d="M500 565 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6Z"/>
+  <circle cx="95" cy="620" r="7"/><circle cx="455" cy="455" r="6"/>
+</g>
+<g id="book" class="anim">
+  <path d="M85 500 Q140 472 185 498 L185 590 Q140 565 85 592Z" fill="#FBF7EC"/>
+  <path d="M275 500 Q230 472 185 498 L185 590 Q230 565 275 592Z" fill="#FFFFFF"/>
+  <line x1="185" y1="498" x2="185" y2="590" stroke="#D8CBB2" stroke-width="5"/>
+  <path d="M105 515 L165 500 M105 540 L165 525 M105 565 L165 550 M205 500 L255 515 M205 525 L255 540 M205 550 L255 565" stroke="#C9B99A" stroke-width="5" stroke-linecap="round"/>
+  <rect x="108" y="488" width="34" height="24" fill="#E8DCC2"/>
+</g>
+<g id="planet" class="anim">
+  <ellipse cx="455" cy="500" rx="82" ry="24" fill="none" stroke="#D9A8C8" stroke-width="9" transform="rotate(-14 455 500)"/>
+  <circle cx="455" cy="495" r="46" fill="#C99AC0"/>
+  <path d="M418 472 Q455 492 492 470" stroke="#B57FA8" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+<g id="magnifier" class="anim">
+  <circle cx="478" cy="640" r="42" fill="#CDE6F2" stroke="#5A6B73" stroke-width="9"/>
+  <line x1="508" y1="672" x2="545" y2="715" stroke="#9A6B4A" stroke-width="15" stroke-linecap="round"/>
+  <path d="M455 618 Q470 605 488 612" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+</g>
+<g id="figure">
+  <path d="M150 760 Q160 665 270 655 Q375 665 385 760 L385 800 L150 800Z" fill="#9B7BB8"/>
+  <path d="M175 745 Q130 800 205 812" stroke="#F6C6A8" stroke-width="38" fill="none" stroke-linecap="round"/>
+  <path d="M365 745 Q405 800 335 812" stroke="#F6C6A8" stroke-width="38" fill="none" stroke-linecap="round"/>
+  <rect x="252" y="618" width="36" height="45" rx="14" fill="#F6C6A8"/>
+  <path d="M242 554 Q172 590 162 670 Q212 644 234 602 Z" fill="#26343B"/><circle cx="270" cy="568" r="49" fill="#26343B"/><ellipse cx="270" cy="584" rx="37" ry="41" fill="#F6C6A8"/><path d="M228 570 A44 44 0 0 1 312 570 Q270 542 228 570Z" fill="#26343B"/>
+</g>
+<g id="rabbit-hole">
+  <ellipse cx="280" cy="885" rx="235" ry="112" fill="#3E2752"/>
+  <ellipse cx="225" cy="892" rx="150" ry="82" fill="#2E1B40"/>
+  <g id="hole-circle-lines" fill="none" stroke="#8E6FB0" stroke-width="4">
+    <path d="M62 850 A235 112 0 0 0 150 968"/>
+    <path d="M92 845 A200 95 0 0 0 165 950"/>
+    <path d="M122 842 A165 78 0 0 0 182 932"/>
+  </g>
+  <g id="stairs"><polygon points="219.2,776.8 328.9,775.4 302.0,835.7 252.6,836.3" fill="#B79ACB" stroke="#7E5FA0" stroke-width="3"/><polygon points="326.2,781.5 419.8,802.7 346.6,845.8 302.0,835.7" fill="#9B7BB8" stroke="#7E5FA0" stroke-width="3"/><polygon points="411.6,807.5 471.1,844.5 376.6,864.5 346.6,845.8" fill="#B79ACB" stroke="#7E5FA0" stroke-width="3"/><polygon points="459.3,847.0 476.0,889.9 385.6,887.6 376.6,864.5" fill="#9B7BB8" stroke="#7E5FA0" stroke-width="3"/><polygon points="463.0,889.6 438.7,928.7 371.6,910.2 385.6,887.6" fill="#B79ACB" stroke="#7E5FA0" stroke-width="3"/><polygon points="427.5,925.6 372.8,953.1 337.6,927.3 371.6,910.2" fill="#9B7BB8" stroke="#7E5FA0" stroke-width="3"/><polygon points="365.8,947.9 296.5,959.6 291.1,935.1 337.6,927.3" fill="#B79ACB" stroke="#7E5FA0" stroke-width="3"/></g>
+</g>
+
+<g id="label">
+<text x="280" y="1115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#523A73">CURIOSITY &amp;</text>
+<text x="280" y="1171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#523A73">RABBIT HOLES</text>
+</g>
+</svg>

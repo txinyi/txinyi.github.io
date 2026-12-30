@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1240" viewBox="0 0 560 1240" role="img" aria-label="Taoist Philosophy">
+<title>Taoist Philosophy</title>
+<style>
+  .anim { transform-box: fill-box; transform-origin: center; }
+</style>
+<g id="background"><rect width="560" height="1240" fill="#AAC3D0"/></g>
+
+<g id="blob"><path d="M80 880 C60 620 130 420 280 390 C420 365 495 560 480 880 Z" fill="#C3D6DE"/></g>
+<g id="yin-yang" class="anim">
+  <circle cx="280" cy="420" r="100" fill="#FBF7EC"/>
+  <path d="M280 320 A100 100 0 0 1 280 520 A50 50 0 0 1 280 420 A50 50 0 0 0 280 320Z" fill="#8FAE94"/>
+  <circle cx="280" cy="370" r="16" fill="#8FAE94"/>
+  <circle cx="280" cy="470" r="16" fill="#FBF7EC"/>
+</g>
+<g id="mountains">
+  <path d="M45 880 L175 650 L300 880 Z" fill="#93AFC0"/>
+  <path d="M250 880 L395 625 L520 880 Z" fill="#7E9DB0"/>
+  <path d="M90 880 L205 715 L320 880 Z" fill="#7E9DB0" opacity="0.75"/>
+</g>
+<g id="rock"><ellipse cx="280" cy="915" rx="215" ry="48" fill="#7E9DB0"/><ellipse cx="280" cy="895" rx="205" ry="48" fill="#A7BEC9"/></g>
+<g id="pine">
+  <path d="M445 855 Q455 790 440 745" stroke="#9A6B4A" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <ellipse cx="415" cy="735" rx="48" ry="24" fill="#6E9778"/>
+  <ellipse cx="465" cy="705" rx="52" ry="26" fill="#87AC8B"/>
+  <ellipse cx="430" cy="672" rx="42" ry="22" fill="#6E9778"/>
+</g>
+<g id="figure">
+  <path d="M155 885 Q280 815 405 885 Q415 918 365 925 L195 925 Q145 918 155 885Z" fill="#F5EDDC"/>
+  <path d="M215 715 Q205 815 230 870 L330 870 Q355 815 345 715 Q280 688 215 715Z" fill="#F5EDDC"/>
+  <path d="M240 712 L315 800 M320 712 L245 800" stroke="#DCC9A8" stroke-width="6" opacity="0.8" stroke-linecap="round"/>
+  <ellipse cx="280" cy="848" rx="34" ry="17" fill="#F6C6A8"/>
+  <rect x="262" y="668" width="36" height="45" rx="14" fill="#F6C6A8"/>
+  <circle cx="280" cy="570" r="19" fill="#26343B"/><circle cx="280" cy="618" r="49" fill="#26343B"/><ellipse cx="280" cy="634" rx="37" ry="41" fill="#F6C6A8"/><path d="M238 620 A44 44 0 0 1 322 620 Q280 592 238 620Z" fill="#26343B"/>
+  <line x1="252" y1="566" x2="308" y2="566" stroke="#C9A86A" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g id="tea">
+  <path d="M415 880 L485 880 Q480 918 450 920 Q420 918 415 880Z" fill="#FBF7EC"/>
+  <ellipse cx="450" cy="880" rx="35" ry="9" fill="#B97F4E"/>
+  <g id="tea-steam"><path d="M440 862 C430 845 448 835 440 818 M462 862 C452 845 470 835 462 818" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grass"><path d="M95 900 Q90 865 75 845 M108 902 Q108 868 98 848 M120 902 Q128 870 140 852" stroke="#6E9778" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+
+<g id="label">
+<text x="280" y="1115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#2F4A63">TAOIST</text>
+<text x="280" y="1171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#2F4A63">PHILOSOPHY</text>
+</g>
+</svg>

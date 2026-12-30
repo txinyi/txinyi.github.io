@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1240" viewBox="0 0 560 1240" role="img" aria-label="Making &amp; Tinkering">
+<title>Making &amp; Tinkering</title>
+<style>
+  .anim { transform-box: fill-box; transform-origin: center; }
+</style>
+<g id="background"><rect width="560" height="1240" fill="#F8D978"/></g>
+
+<g id="desk-shadow"><ellipse cx="280" cy="940" rx="230" ry="55" fill="#F0C75E"/></g>
+<g id="gear" class="anim"><path d="M208.0,500.0 L206.9,511.3 L193.9,518.2 L189.5,526.4 L191.0,541.0 L182.2,548.2 L168.2,543.9 L159.3,546.6 L150.0,558.0 L138.7,556.9 L131.8,543.9 L123.6,539.5 L109.0,541.0 L101.8,532.2 L106.1,518.2 L103.4,509.3 L92.0,500.0 L93.1,488.7 L106.1,481.8 L110.5,473.6 L109.0,459.0 L117.8,451.8 L131.8,456.1 L140.7,453.4 L150.0,442.0 L161.3,443.1 L168.2,456.1 L176.4,460.5 L191.0,459.0 L198.2,467.8 L193.9,481.8 L196.6,490.7 Z" fill="#7FA886"/><circle cx="150" cy="500" r="26" fill="#F8D978"/></g>
+<g id="bulb" class="anim">
+  <g stroke="#E8B84B" stroke-width="6" stroke-linecap="round">
+    <line x1="468" y1="372" x2="468" y2="352"/><line x1="422" y1="392" x2="410" y2="378"/>
+    <line x1="514" y1="392" x2="526" y2="378"/><line x1="412" y1="434" x2="394" y2="434"/>
+    <line x1="524" y1="434" x2="542" y2="434"/>
+  </g>
+  <circle cx="468" cy="434" r="44" fill="#FBE3A1"/>
+  <path d="M454 449 Q468 416 482 449" stroke="#E8B84B" stroke-width="5" fill="none"/>
+  <rect x="450" y="474" width="36" height="26" rx="5" fill="#7E9DB0"/>
+</g>
+<g id="figure">
+  <path d="M300 700 Q305 615 385 608 Q465 615 470 700 L470 800 L300 800Z" fill="#7FA886"/>
+  <path d="M318 690 Q255 745 268 800" stroke="#F6C6A8" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <path d="M455 700 Q490 765 452 812" stroke="#F6C6A8" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <rect x="367" y="572" width="36" height="45" rx="14" fill="#F6C6A8"/>
+  <circle cx="385" cy="524" r="49" fill="#26343B"/><ellipse cx="385" cy="540" rx="37" ry="41" fill="#F6C6A8"/><path d="M343 526 A44 44 0 0 1 427 526 Q385 498 343 526Z" fill="#26343B"/>
+</g>
+<g id="desk"><rect x="55" y="800" width="450" height="34" rx="8" fill="#EFC39B"/><rect x="55" y="828" width="450" height="16" fill="#DFA878"/></g>
+<g id="scissors-pot">
+  <path d="M92 745 L178 745 L170 832 Q168 845 155 845 L115 845 Q102 845 100 832Z" fill="#FBF7EC"/>
+  <circle cx="112" cy="688" r="21" fill="none" stroke="#E87A90" stroke-width="11"/>
+  <circle cx="152" cy="688" r="21" fill="none" stroke="#E87A90" stroke-width="11"/>
+  <path d="M118 705 L140 760 M146 705 L128 760" stroke="#9AA7AD" stroke-width="8" stroke-linecap="round"/>
+  <path d="M185 672 L205 760 L188 764 L172 682Z" fill="#5F8A6B"/>
+  <polygon points="185,672 196,652 202,676" fill="#F6C6A8"/>
+</g>
+<g id="screwdriver"><line x1="272" y1="782" x2="330" y2="828" stroke="#9AA7AD" stroke-width="9" stroke-linecap="round"/><rect x="252" y="752" width="24" height="46" rx="11" fill="#C6503C" transform="rotate(38 264 775)"/></g>
+<g id="robot">
+  <rect x="322" y="792" width="92" height="42" rx="12" fill="#B9C8CE"/>
+  <rect x="388" y="762" width="42" height="38" rx="10" fill="#D7E2E6"/>
+  <circle cx="408" cy="781" r="8" fill="#26343B"/>
+  <line x1="409" y1="762" x2="409" y2="742" stroke="#9AA7AD" stroke-width="5"/><circle cx="409" cy="738" r="7" fill="#C6503C"/>
+  <circle cx="338" cy="840" r="20" fill="#26343B"/><circle cx="338" cy="840" r="9" fill="#D7E2E6"/>
+  <circle cx="402" cy="842" r="13" fill="#26343B"/>
+  <rect x="345" y="804" width="34" height="18" rx="4" fill="#FBF7EC"/>
+</g>
+<g id="papers">
+  <g id="paper-stack">
+    <rect x="88" y="862" width="150" height="14" fill="#E8E2D4"/>
+    <rect x="88" y="850" width="150" height="14" fill="#FBF7EC"/>
+    <rect x="88" y="838" width="150" height="14" fill="#FFFFFF"/>
+    <path d="M105 845 L170 845 M105 845 L140 838 M150 845 L205 845" stroke="#B9C8CE" stroke-width="3"/>
+    <rect x="100" y="812" width="42" height="42" rx="4" fill="#F7E3A1" transform="rotate(-6 121 833)"/>
+  </g>
+  <g id="note-sheet">
+    <rect x="285" y="855" width="185" height="92" rx="5" fill="#FFFFFF"/>
+    <path d="M305 880 L400 880 M305 902 L400 902 M305 924 L365 924" stroke="#B9C8CE" stroke-width="5" stroke-linecap="round"/>
+    <rect x="305" y="872" width="13" height="13" fill="none" stroke="#B9C8CE" stroke-width="3"/>
+    <rect x="305" y="894" width="13" height="13" fill="none" stroke="#B9C8CE" stroke-width="3"/>
+    <circle cx="425" cy="918" r="17" fill="none" stroke="#B9C8CE" stroke-width="4"/>
+    <rect x="432" y="900" width="42" height="42" rx="4" fill="#BFD8C2"/>
+  </g>
+</g>
+
+<g id="label">
+<text x="280" y="1115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#7A5414">MAKING &amp;</text>
+<text x="280" y="1171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#7A5414">TINKERING</text>
+</g>
+</svg>

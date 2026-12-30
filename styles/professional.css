@@ -1,0 +1,323 @@
+/* ═══════════════════════════════════════════════════════
+   professional.css — Professional-edition components
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Lead layout ─────────────────────────────────────── */
+.paper-lead-main {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(18px, 3vw, 34px);
+}
+
+.paper-lead-footer {
+  margin-top: 8px;
+}
+
+.paper-lead-footer .contact-links {
+  margin-top: 0;
+}
+
+.editor-note-copy {
+  max-width: 60ch;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.editor-note-languages {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.editor-note-languages > span:first-child {
+  margin-right: 4px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.editor-note-languages > span:not(:first-child) {
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.editor-note-languages + .contact-links {
+  margin-top: 12px;
+}
+
+/* ── Profile image ───────────────────────────────────── */
+.paper-profile {
+  margin: 0;
+  perspective: 700px;
+}
+
+.paper-profile img {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  aspect-ratio: 1;
+  background: var(--surface);
+  object-fit: cover;
+  transform-style: preserve-3d;
+}
+
+/* ── Typing animation ────────────────────────────────── */
+.typing-char {
+  display: inline-block;
+  white-space: pre;
+}
+
+.typing-caret {
+  display: inline-block;
+  height: 0.9em;
+  margin-left: 3px;
+  border-left: 1px solid currentColor;
+  animation: caret-blink 760ms step-end infinite;
+  vertical-align: -0.1em;
+}
+
+@keyframes caret-blink {
+  50% { opacity: 0; }
+}
+
+/* ── Contact links ───────────────────────────────────── */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 24px;
+}
+
+.contact-links a,
+.contact-links button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.contact-links a:hover,
+.contact-links button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ── Toolbox (extends .paper-section + .paper-entry) ── */
+.toolbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(4, auto);
+  grid-auto-flow: column;
+  column-gap: clamp(24px, 5vw, 56px);
+  margin: 16px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+  list-style: none;
+  counter-reset: toolbox-entry;
+}
+
+.toolbox-entry {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 12px;
+  counter-increment: toolbox-entry;
+}
+
+.toolbox-entry::before {
+  content: counter(toolbox-entry, decimal-leading-zero);
+  padding-top: 2px;
+  color: var(--muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.toolbox-entry:nth-child(n + 5) {
+  padding-left: clamp(20px, 4vw, 44px);
+  border-left: 1px solid var(--line);
+}
+
+/* ── Education (extends .paper-section + .paper-entry) ─ */
+.education-list {
+  margin: 16px 0 0;
+  border-top: 1px solid var(--ink);
+}
+
+/* ── Contact section ─────────────────────────────────── */
+.paper-contact-copy {
+  max-width: 550px;
+}
+
+/* ── Contact form ────────────────────────────────────── */
+.paper-contact form {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 16px 24px;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.form-contact-details {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+
+.form-message-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-message-column > button {
+  align-self: flex-start;
+  margin-top: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a09f98;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--ink);
+  background: #fff;
+  outline: none;
+}
+
+.form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.paper-contact button[type="submit"] {
+  padding: 13px 20px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.paper-contact button[type="submit"]:hover {
+  background: transparent;
+  color: var(--ink);
+}
+
+/* ── Responsive (professional) ───────────────────────── */
+@media (max-width: 800px) {
+  .paper-lead-footer {
+    display: grid;
+    grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.8fr);
+    gap: clamp(18px, 3vw, 34px);
+  }
+
+  .paper-lead-footer .contact-links {
+    grid-column: 2;
+    gap: 8px 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .paper-lead-main {
+    grid-template-columns: minmax(84px, 0.65fr) minmax(0, 1.5fr);
+    gap: 16px;
+  }
+
+  .paper-profile img {
+    max-width: 180px;
+  }
+
+  .toolbox-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-auto-flow: row;
+  }
+
+  .toolbox-entry:nth-child(n + 5) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .paper-contact form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-message-column > button {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .paper-lead-footer {
+    grid-template-columns: minmax(84px, 0.65fr) minmax(0, 1.5fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .paper-lead-main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .paper-profile img {
+    margin: 0 auto;
+  }
+
+  .paper-lead-footer {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .paper-lead-footer .contact-links {
+    grid-column: 1;
+  }
+}

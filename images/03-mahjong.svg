@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1240" viewBox="0 0 560 1240" role="img" aria-label="Mahjong">
+<title>Mahjong</title>
+<style>
+  .anim { transform-box: fill-box; transform-origin: center; }
+</style>
+<g id="background"><rect width="560" height="1240" fill="#F4A98C"/></g>
+
+<g id="table-shadow"><ellipse cx="280" cy="930" rx="225" ry="55" fill="#EE8F6E"/></g>
+<g id="figure">
+  <path d="M185 720 Q190 640 280 632 Q370 640 375 720 L375 760 L185 760Z" fill="#FBF0DD"/>
+  <rect x="262" y="600" width="36" height="45" rx="14" fill="#F6C6A8"/>
+  <circle cx="280" cy="503" r="19" fill="#26343B"/><circle cx="280" cy="551" r="49" fill="#26343B"/><ellipse cx="280" cy="567" rx="37" ry="41" fill="#F6C6A8"/><path d="M238 553 A44 44 0 0 1 322 553 Q280 525 238 553Z" fill="#26343B"/>
+</g>
+<g id="big-tile-left" class="anim">
+  <rect x="52" y="650" width="105" height="145" rx="16" fill="#8FBC9F" transform="rotate(-8 105 722)"/>
+  <rect x="44" y="642" width="105" height="145" rx="16" fill="#FBF3E2" transform="rotate(-8 96 714)"/>
+  <text x="96" y="745" text-anchor="middle" font-family="Noto Serif CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700" fill="#C6503C" transform="rotate(-8 96 714)">中</text>
+</g>
+<g id="big-tile-right" class="anim">
+  <rect x="412" y="650" width="105" height="145" rx="16" fill="#8FBC9F" transform="rotate(8 464 722)"/>
+  <rect x="404" y="642" width="105" height="145" rx="16" fill="#FBF3E2" transform="rotate(8 456 714)"/>
+  <text x="456" y="745" text-anchor="middle" font-family="Noto Serif CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="66" font-weight="700" fill="#4E8A5F" transform="rotate(8 456 714)">發</text>
+</g>
+<g id="table">
+  <polygon points="105,745 455,745 500,905 60,905" fill="#EFC39B"/>
+  <polygon points="60,905 500,905 500,935 60,935" fill="#DFA878"/>
+  <rect x="105" y="935" width="34" height="55" fill="#DFA878"/>
+  <rect x="421" y="935" width="34" height="55" fill="#DFA878"/>
+</g>
+<g id="tiles">
+  <rect x="185" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="214" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="243" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="272" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="301" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="330" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="359" y="758" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/>
+  <rect x="185" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="214" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="243" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="272" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="301" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="330" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="359" y="852" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/>
+  <rect x="128" y="775" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="128" y="812" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="128" y="849" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/>
+  <rect x="408" y="775" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="408" y="812" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="408" y="849" width="26" height="34" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/>
+  <rect x="232" y="805" width="22" height="28" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="257" y="805" width="22" height="28" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="282" y="805" width="22" height="28" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/><rect x="307" y="805" width="22" height="28" rx="4" fill="#FBF3E2" stroke="#8FBC9F" stroke-width="3"/>
+</g>
+<g id="dice"><g><polygon points="382,862 401.32,842.68 447.32,842.68 428,862" fill="#FFFFFF"/><polygon points="428,862 447.32,842.68 447.32,888.68 428,908" fill="#E8E2D4"/><rect x="382" y="862" width="46" height="46" rx="7" fill="#FBF7EC"/><circle cx="395.8" cy="873.5" r="3.9" fill="#26343B"/><circle cx="414.2" cy="873.5" r="3.9" fill="#26343B"/><circle cx="395.8" cy="885.0" r="3.9" fill="#26343B"/><circle cx="414.2" cy="885.0" r="3.9" fill="#26343B"/><circle cx="395.8" cy="896.5" r="3.9" fill="#26343B"/><circle cx="414.2" cy="896.5" r="3.9" fill="#26343B"/><ellipse cx="400.3" cy="856.6" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="420.5" cy="856.6" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="414.7" cy="852.3" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="408.8" cy="848.1" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="429.0" cy="848.1" rx="3.7" ry="2.3" fill="#26343B"/></g><g><polygon points="442,838 461.32,818.68 507.32,818.68 488,838" fill="#FFFFFF"/><polygon points="488,838 507.32,818.68 507.32,864.68 488,884" fill="#E8E2D4"/><rect x="442" y="838" width="46" height="46" rx="7" fill="#FBF7EC"/><circle cx="454.9" cy="850.9" r="3.9" fill="#26343B"/><circle cx="475.1" cy="850.9" r="3.9" fill="#26343B"/><circle cx="465.0" cy="861.0" r="3.9" fill="#26343B"/><circle cx="454.9" cy="871.1" r="3.9" fill="#26343B"/><circle cx="475.1" cy="871.1" r="3.9" fill="#26343B"/><ellipse cx="461.6" cy="832.2" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="480.0" cy="832.2" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="469.3" cy="824.5" rx="3.7" ry="2.3" fill="#26343B"/><ellipse cx="487.7" cy="824.5" rx="3.7" ry="2.3" fill="#26343B"/></g></g>
+
+<g id="label">
+<text x="280" y="1150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#8A3B2A">MAHJONG</text>
+</g>
+</svg>

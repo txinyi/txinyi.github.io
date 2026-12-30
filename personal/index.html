@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbfaf8">
+  <title>Personal Edition — Xin Yi, Tan</title>
+
+  <link rel="stylesheet" href="../styles/shared.css">
+  <link rel="stylesheet" href="../styles/personal.css">
+
+  <script>
+    if (new URLSearchParams(window.location.search).get("from") &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("is-arriving");
+    }
+  </script>
+</head>
+<body>
+  <main class="newspaper-page" data-page="personal">
+    <header class="paper-masthead paper-reveal">
+      <div class="paper-kicker">
+        <nav class="paper-nav" aria-label="Portfolio mode">
+          <a href="../" data-nav-target="professional">Professional</a>
+          <span class="paper-nav-separator" aria-hidden="true">/</span>
+          <span aria-current="page">Personal</span>
+        </nav>
+        <span id="edition-date"></span>
+      </div>
+      <p class="paper-overline">An occasional journal</p>
+      <h2>The Xin Yi Times</h2>
+      <p class="paper-deck">Small stories, side quests, and everyday moments.</p>
+    </header>
+
+    <section class="paper-lead paper-reveal">
+      <div>
+        <p class="paper-label">Editor's note / 001</p>
+        <h3>Curious about the world, in all its little directions</h3>
+        <p>I'm quite the homebody at heart. I enjoy quiet days, exploring interesting topics, picking up new hobbies and occasionally disappearing down a rabbit hole. While I love the comfort of home, I also enjoy escaping into nature, discovering scenic places and finding a little peace away from the busy world.</p>
+      </div>
+      <aside class="paper-aside">
+        <span>IN THIS ISSUE</span>
+        <ol>
+          <li>Off the clock</li>
+          <li>Currently curious</li>
+          <li>Collected moments</li>
+          <li>Side projects</li>
+        </ol>
+      </aside>
+    </section>
+
+    <section class="paper-section paper-reveal">
+      <p class="paper-label">01 / Off the clock</p>
+      <h3>Things I love</h3>
+      <ul class="hobbies-gallery" aria-label="Five interests">
+        <li><img src="../images/01-mind-body-wellness.svg" alt="Mind and body wellness"></li>
+        <li><img src="../images/02-taoist-philosophy.svg" alt="Taoist philosophy"></li>
+        <li><img src="../images/03-mahjong.svg" alt="Mahjong"></li>
+        <li><img src="../images/04-making-tinkering.svg" alt="Making and tinkering"></li>
+        <li><img src="../images/05-curiosity-rabbit-holes.svg" alt="Curiosity and rabbit holes"></li>
+      </ul>
+    </section>
+
+    <div class="paper-curiosity-row">
+      <section class="paper-section paper-reveal">
+        <p class="paper-label">02 / Currently curious</p>
+        <h3>Always exploring</h3>
+        <div class="book-feature">
+          <img class="book-cover" src="../images/huangdineijing.jpg" alt="Cover of the illustrated edition of Huangdi Neijing">
+          <div class="book-copy">
+            <h4 class="book-title">《黄帝内经》(漫画版)<br>The Yellow Emperor's Inner Canon (Illustrated)</h4>
+            <p class="book-description">An introduction to traditional Chinese medicine, exploring the connection between the human body, nature, health and balance.</p>
+          </div>
+        </div>
+        <div class="mini-booklist">
+          <h4 class="mini-booklist-heading">A couple to explore next</h4>
+          <ul class="mini-booklist-items">
+            <li>
+              <span class="mini-booklist-title">Tao Te Ching</span>
+              <p class="mini-booklist-note">A classic starting point for exploring simplicity, balance, and the Way.</p>
+            </li>
+            <li>
+             <span class="mini-booklist-title">The Success Principles — Jack Canfield</span>
+              <p class="mini-booklist-note">Practical principles for building confidence, taking responsibility and turning personal goals into meaningful achievements.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="paper-section paper-reveal">
+        <p class="paper-label">03 / Collected moments</p>
+        <h3>Little things worth remembering</h3>
+        <div class="moments-carousel" role="region" aria-label="Collected moments photo carousel">
+          <div class="moments-frame">
+            <div class="moments-empty">Add photo paths in the page script to begin.</div>
+          </div>
+          <div class="moments-controls" hidden>
+            <button class="moments-arrow" type="button" data-direction="-1" aria-label="Previous photo">←</button>
+            <span class="moments-count"></span>
+            <button class="moments-arrow" type="button" data-direction="1" aria-label="Next photo">→</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="paper-section paper-reveal">
+      <p class="paper-label">04 / Personal projects</p>
+      <h3>Experiments &amp; side quests</h3>
+      <p>No side projects to share just yet. This column is ready for the next idea that becomes too interesting not to build.</p>
+    </section>
+
+    <footer class="paper-footer paper-reveal">
+      <span>Xinyi's personal notebook</span>
+      <span>End of this edition · More soon</span>
+    </footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="../scripts/shared.js"></script>
+  <script>
+    initEditionDate();
+    initPageTransition();
+    initScrollReveal();
+
+    /* ── Moments carousel ────────────────────────────── */
+    const momentImages = [
+      { src: "../images/moments/20221021_150341.jpg",       alt: "A person looking out over a blue sea from a rocky coastal viewpoint" },
+      { src: "../images/moments/IMG_20240325_141839.jpg",   alt: "A temple built among large rocks on a mountain" },
+      { src: "../images/moments/IMG_20240331_144824.jpg",   alt: "Clear water flowing over rocks through a wooded stream" },
+      { src: "../images/moments/IMG_20240918_134704.jpg",   alt: "Layers of green mountain ridges beneath a wide bank of clouds" },
+      { src: "../images/moments/IMG_20250415_153355.jpg",   alt: "A small plush toy held up against a leafy outdoor background" },
+      { src: "../images/moments/IMG_20250417_141218.jpg",   alt: "A broad green tree shading a quiet park lawn" },
+      { src: "../images/moments/IMG_20260403_160700.jpg",   alt: "Tall limestone rock formations reflected in a pool" },
+    ];
+
+    for (let i = momentImages.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [momentImages[i], momentImages[j]] = [momentImages[j], momentImages[i]];
+    }
+
+    const carousel = document.querySelector(".moments-carousel");
+    const frame    = carousel.querySelector(".moments-frame");
+    const controls = carousel.querySelector(".moments-controls");
+    const counter  = carousel.querySelector(".moments-count");
+    const reduced  = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let active = 0;
+    let timer;
+
+    function showMoment(i) {
+      active = (i + momentImages.length) % momentImages.length;
+      const m = momentImages[active];
+
+      const img = document.createElement("img");
+      img.className = "moments-image";
+      img.alt = m.alt;
+
+      img.addEventListener("load", () => {
+        const prev = frame.querySelector(".moments-image.is-active");
+        frame.append(img);
+
+        img.addEventListener("transitionend", (e) => {
+          if (e.propertyName === "opacity" && !img.classList.contains("is-active")) img.remove();
+        });
+
+        if (prev) prev.classList.remove("is-active");
+        requestAnimationFrame(() => img.classList.add("is-active"));
+      }, { once: true });
+
+      img.src = m.src;
+      counter.textContent = `${active + 1} / ${momentImages.length}`;
+    }
+
+    function stopTimer()  { clearInterval(timer); timer = undefined; }
+    function startTimer() {
+      stopTimer();
+      if (momentImages.length > 1 &&
+          !reduced.matches &&
+          !carousel.matches(":hover") &&
+          !carousel.matches(":focus-within") &&
+          !document.hidden) {
+        timer = setInterval(() => showMoment(active + 1), 5000);
+      }
+    }
+
+    if (momentImages.length) {
+      controls.hidden = false;
+      carousel.querySelector(".moments-empty").remove();
+      showMoment(0);
+
+      carousel.querySelectorAll(".moments-arrow").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showMoment(active + Number(btn.dataset.direction));
+          startTimer();
+        });
+      });
+
+      carousel.addEventListener("mouseenter", stopTimer);
+      carousel.addEventListener("mouseleave", startTimer);
+      carousel.addEventListener("focusin",    stopTimer);
+      carousel.addEventListener("focusout",   startTimer);
+      document.addEventListener("visibilitychange", startTimer);
+      reduced.addEventListener("change", startTimer);
+      startTimer();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1240" viewBox="0 0 560 1240" role="img" aria-label="Mind &amp; Body Wellness">
+<title>Mind &amp; Body Wellness</title>
+<style>
+  .anim { transform-box: fill-box; transform-origin: center; }
+</style>
+<g id="background"><rect width="560" height="1240" fill="#B9CBA8"/></g>
+
+<g id="blob"><path d="M95 880 C55 640 85 430 205 380 C300 340 430 390 460 540 C485 665 455 820 400 880 Z" fill="#CCDCBE"/></g>
+<g id="sun" class="anim"><circle cx="395" cy="470" r="72" fill="#F7E3A1"/></g>
+<g id="mat"><ellipse cx="280" cy="905" rx="225" ry="52" fill="#9DBB92"/><ellipse cx="280" cy="888" rx="225" ry="52" fill="#C4D8B8"/></g>
+<g id="plant">
+  <path d="M92 820 L102 885 Q105 900 122 900 L158 900 Q175 900 178 885 L188 820 Z" fill="#F3EAD8"/>
+  <path d="M140 825 C138 760 130 710 105 665 M140 825 C145 755 160 705 190 670 M140 825 C140 770 140 725 140 680" stroke="#5F8A6B" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="92" cy="655" rx="20" ry="42" fill="#6E9778" transform="rotate(-28 92 655)"/>
+  <ellipse cx="140" cy="640" rx="20" ry="46" fill="#87AC8B"/>
+  <ellipse cx="198" cy="660" rx="20" ry="42" fill="#6E9778" transform="rotate(28 198 660)"/>
+  <ellipse cx="105" cy="715" rx="17" ry="34" fill="#87AC8B" transform="rotate(-35 105 715)"/>
+  <ellipse cx="185" cy="720" rx="17" ry="34" fill="#87AC8B" transform="rotate(35 185 720)"/>
+</g>
+<g id="figure">
+  <path d="M150 880 Q280 810 410 880 Q420 915 370 922 L190 922 Q140 915 150 880Z" fill="#7FA886"/>
+  <path d="M205 885 Q280 845 355 885" stroke="#5F8A6B" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <ellipse cx="335" cy="905" rx="34" ry="14" fill="#F6C6A8"/>
+  <path d="M225 700 Q215 800 235 855 L325 855 Q345 800 335 700 Q280 675 225 700Z" fill="#7FA886"/>
+  <path d="M228 720 Q175 790 158 852" stroke="#F6C6A8" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <path d="M332 720 Q385 790 402 852" stroke="#F6C6A8" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <circle cx="155" cy="862" r="17" fill="#F6C6A8"/><circle cx="405" cy="862" r="17" fill="#F6C6A8"/>
+  <rect x="262" y="655" width="36" height="45" rx="14" fill="#F6C6A8"/>
+  <circle cx="280" cy="558" r="19" fill="#26343B"/><circle cx="280" cy="606" r="49" fill="#26343B"/><ellipse cx="280" cy="622" rx="37" ry="41" fill="#F6C6A8"/><path d="M238 608 A44 44 0 0 1 322 608 Q280 580 238 608Z" fill="#26343B"/>
+</g>
+<g id="incense">
+  <path d="M415 885 L525 885 Q515 940 470 942 Q425 940 415 885Z" fill="#B97F4E"/>
+  <ellipse cx="470" cy="885" rx="55" ry="14" fill="#8A5A34"/>
+  <line x1="470" y1="882" x2="492" y2="790" stroke="#6B4426" stroke-width="5" stroke-linecap="round"/>
+  <g id="incense-smoke"><path d="M496 782 C475 750 515 730 498 700 C485 678 505 660 500 640" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9"/></g>
+</g>
+
+<g id="label">
+<text x="280" y="1115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#35543F">MIND &amp; BODY</text>
+<text x="280" y="1171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="1" fill="#35543F">WELLNESS</text>
+</g>
+</svg>
