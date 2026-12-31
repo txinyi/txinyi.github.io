@@ -71,25 +71,6 @@
   transform-style: preserve-3d;
 }
 
-/* ── Typing animation ────────────────────────────────── */
-.typing-char {
-  display: inline-block;
-  white-space: pre;
-}
-
-.typing-caret {
-  display: inline-block;
-  height: 0.9em;
-  margin-left: 3px;
-  border-left: 1px solid currentColor;
-  animation: caret-blink 760ms step-end infinite;
-  vertical-align: -0.1em;
-}
-
-@keyframes caret-blink {
-  50% { opacity: 0; }
-}
-
 /* ── Contact links ───────────────────────────────────── */
 .contact-links {
   display: flex;

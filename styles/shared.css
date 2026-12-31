@@ -131,6 +131,24 @@ html.is-arriving .newspaper-page {
   font-style: italic;
 }
 
+.typing-char {
+  display: inline-block;
+  white-space: pre;
+}
+
+.typing-caret {
+  display: inline-block;
+  height: 0.9em;
+  margin-left: 3px;
+  border-left: 1px solid currentColor;
+  animation: caret-blink 760ms step-end infinite;
+  vertical-align: -0.1em;
+}
+
+@keyframes caret-blink {
+  50% { opacity: 0; }
+}
+
 /* ── Lead ────────────────────────────────────────────── */
 .paper-lead {
   padding: 30px 0;

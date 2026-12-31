@@ -147,3 +147,54 @@ function initScrollReveal(onReveal) {
 
   targets.forEach((t) => observer.observe(t));
 }
+
+/** Type the masthead deck when its scroll reveal begins. */
+function initMastheadTyping() {
+  const masthead = document.querySelector(".paper-masthead");
+  const deck = masthead?.querySelector(".paper-deck");
+  let playDeckTyping;
+
+  if (
+    deck &&
+    typeof gsap !== "undefined" &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
+    const deckText = deck.textContent;
+    const deckChars = [];
+    const frag = document.createDocumentFragment();
+
+    deck.setAttribute("aria-label", deckText);
+
+    Array.from(deckText).forEach((ch) => {
+      const span = document.createElement("span");
+      span.className = "typing-char";
+      span.setAttribute("aria-hidden", "true");
+      span.textContent = ch;
+      deckChars.push(span);
+      frag.appendChild(span);
+    });
+
+    const caret = document.createElement("span");
+    caret.className = "typing-caret";
+    caret.setAttribute("aria-hidden", "true");
+    frag.appendChild(caret);
+    deck.replaceChildren(frag);
+    gsap.set(deckChars, { autoAlpha: 0 });
+
+    playDeckTyping = () => {
+      gsap.to(deckChars, {
+        autoAlpha: 1, duration: 0.01, stagger: 0.035, ease: "none",
+        onComplete: () => caret.remove(),
+      });
+    };
+  }
+
+  initScrollReveal((target, tl) => {
+    if (!playDeckTyping) return;
+    if (target === masthead && tl) {
+      tl.call(playDeckTyping, [], "-=0.08");
+    } else if (target === null) {
+      gsap.delayedCall(0.45, playDeckTyping);
+    }
+  });
+}

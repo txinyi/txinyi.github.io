@@ -50,15 +50,15 @@
       </div>
       <div class="paper-lead-footer">
         <div class="contact-links">
-          <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/txinyi" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-github"></i>
             <span>GitHub</span>
           </a>
-          <button type="button" onclick="copyEmail()">
+          <button type="button" title="txinyi.me@gmail.com" aria-label="Copy email address" onclick="copyEmail(this)">
             <i class="fa-regular fa-envelope"></i>
-            <span>Email</span>
+            <span aria-live="polite">Email</span>
           </button>
-          <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+          <a href="https://linkedin.com/in/txinyi00" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-linkedin"></i>
             <span>LinkedIn</span>
           </a>
@@ -146,7 +146,7 @@
       <p class="paper-contact-copy">Have an interesting idea, freelance opportunity, or just want to say hello? I'd love to hear from you.</p>
 
       <form action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="access_key" value="7a482dc6-926c-41b4-a673-14e3041e65d6">
         <input type="hidden" name="subject" value="New Portfolio Enquiry">
 
         <div class="form-contact-details">
@@ -181,48 +181,7 @@
   <script>
     initEditionDate();
     initPageTransition();
-
-    /* ── Typing animation for the masthead deck ──────── */
-    const masthead = document.querySelector(".paper-masthead");
-    const deck = masthead.querySelector(".paper-deck");
-    const deckText = deck.textContent;
-    const deckChars = [];
-    const frag = document.createDocumentFragment();
-
-    deck.setAttribute("aria-label", deckText);
-
-    Array.from(deckText).forEach((ch) => {
-      const span = document.createElement("span");
-      span.className = "typing-char";
-      span.setAttribute("aria-hidden", "true");
-      span.textContent = ch;
-      deckChars.push(span);
-      frag.appendChild(span);
-    });
-
-    const caret = document.createElement("span");
-    caret.className = "typing-caret";
-    caret.setAttribute("aria-hidden", "true");
-    frag.appendChild(caret);
-    deck.replaceChildren(frag);
-
-    if (typeof gsap !== "undefined") gsap.set(deckChars, { autoAlpha: 0 });
-
-    function playDeckTyping() {
-      gsap.to(deckChars, {
-        autoAlpha: 1, duration: 0.01, stagger: 0.035, ease: "none",
-        onComplete: () => caret.remove(),
-      });
-    }
-
-    /* ── Scroll reveal (with typing callback) ────────── */
-    initScrollReveal((target, tl) => {
-      if (target === masthead && tl) {
-        tl.call(playDeckTyping, [], "-=0.08");
-      } else if (target === null) {
-        gsap.delayedCall(0.45, playDeckTyping);
-      }
-    });
+    initMastheadTyping();
 
     /* ── Profile tilt on hover ───────────────────────── */
     if (typeof gsap !== "undefined" &&
@@ -252,11 +211,21 @@
       });
     }
 
-    function copyEmail() {
+    let copyEmailFeedbackTimer;
+
+    async function copyEmail(button) {
       const email = "txinyi.me@gmail.com";
-      navigator.clipboard.writeText(email).catch(() => {
+      try {
+        await navigator.clipboard.writeText(email);
+        const label = button.querySelector("span");
+        label.textContent = "Copied!";
+        clearTimeout(copyEmailFeedbackTimer);
+        copyEmailFeedbackTimer = setTimeout(() => {
+          label.textContent = "Email";
+        }, 2000);
+      } catch {
         window.prompt("Copy this email address:", email);
-      });
+      }
     }
   </script>
 </body>
